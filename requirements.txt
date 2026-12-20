@@ -1,0 +1,6 @@
+sherpa-onnx==2.0.4
+numpy
+soundfile
+matplotlib
+mcp==2.3.0
+pytest
